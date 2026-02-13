@@ -1,0 +1,14 @@
+{
+  "name": "habit-flow",
+  "version": "1.0.0",
+  "description": "This app tracks daily tasks, sleep pattern and summaries to keep you aligned with your goals",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "pg": "^8.18.0"
+  }
+}

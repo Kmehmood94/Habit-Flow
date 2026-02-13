@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Flow</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Habit Flow</h1>
+    <div class="date-nav">
+      <button id="prev-day">&larr;</button>
+      <span id="current-date"></span>
+      <button id="next-day">&rarr;</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="habits">Habits</button>
+      <button class="tab-btn" data-tab="sleep">Sleep</button>
+      <button class="tab-btn" data-tab="summary">Summary</button>
+      <button class="tab-btn" data-tab="stats">Stats</button>
+    </div>
+
+    <div id="habits" class="tab-content active">
+      <div class="card">
+        <h3>Add New Habit</h3>
+        <div class="add-habit-form">
+          <input type="text" id="habit-name" placeholder="Habit name...">
+          <input type="text" id="habit-desc" placeholder="Description (optional)">
+          <button class="btn btn-primary" id="add-habit-btn">Add</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Today's Habits</h3>
+        <div id="habit-list"></div>
+      </div>
+    </div>
+
+    <div id="sleep" class="tab-content">
+      <div class="card">
+        <h3>Sleep Log</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Bed Time</label>
+            <input type="time" id="bed-time">
+          </div>
+          <div class="form-group">
+            <label>Wake Time</label>
+            <input type="time" id="wake-time">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Hours Slept</label>
+            <input type="number" id="sleep-hours" step="0.5" min="0" max="24" placeholder="e.g., 7.5">
+          </div>
+          <div class="form-group">
+            <label>Sleep Quality (1-5)</label>
+            <div class="rating-group" id="sleep-quality"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Notes</label>
+          <textarea id="sleep-notes" placeholder="How did you sleep?"></textarea>
+        </div>
+        <button class="btn btn-primary" id="save-sleep-btn">Save Sleep Log</button>
+      </div>
+    </div>
+
+    <div id="summary" class="tab-content">
+      <div class="card">
+        <h3>Daily Summary</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Mood (1-5)</label>
+            <div class="rating-group" id="mood-rating"></div>
+          </div>
+          <div class="form-group">
+            <label>Energy (1-5)</label>
+            <div class="rating-group" id="energy-rating"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Summary</label>
+          <textarea id="daily-summary" placeholder="How was your day? What did you accomplish?"></textarea>
+        </div>
+        <button class="btn btn-primary" id="save-summary-btn">Save Summary</button>
+      </div>
+    </div>
+
+    <div id="stats" class="tab-content">
+      <div class="card">
+        <h3>Weekly Overview</h3>
+        <div class="stat-grid" id="stats-grid"></div>
+      </div>
+      <div class="card">
+        <h3>Habit Completion (7 Days)</h3>
+        <div id="habit-stats"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
