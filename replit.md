@@ -8,7 +8,7 @@ Habit Flow is a daily habit tracking application that helps users stay aligned w
 
 ## Project Architecture
 - **Backend**: Node.js with Express (server/index.js)
-- **Database**: PostgreSQL via `pg` library
+- **Database**: Replit PostgreSQL (via `pg` library)
 - **Frontend**: Vanilla HTML/CSS/JS served as static files from `public/`
 - **Port**: 5000 (frontend and API on same server)
 
